@@ -134,3 +134,8 @@
 - 🔹 Automate continuous testing and deployment workflows early.
 
 ---
+
+<p align="center">
+  <img src="https://img.shields.io/github/stars/praveenraja23/praveenraja23?style=social" alt="Repo Stars" />
+  <img src="https://img.shields.io/github/forks/praveenraja23/praveenraja23?style=social" alt="Repo Forks" />
+</p>
