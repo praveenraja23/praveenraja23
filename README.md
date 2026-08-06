@@ -139,3 +139,11 @@
   <img src="https://img.shields.io/github/stars/praveenraja23/praveenraja23?style=social" alt="Repo Stars" />
   <img src="https://img.shields.io/github/forks/praveenraja23/praveenraja23?style=social" alt="Repo Forks" />
 </p>
+
+## 🎯 Goals for 2026
+
+- 🚀 Deep dive into AI-assisted developer workflows and LLM agent integration.
+- ⚡ Master WebAssembly and Rust for microservice optimization.
+- 🌐 Expand contributions to top open-source repositories.
+
+---
