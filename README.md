@@ -6,3 +6,13 @@
 </p>
 
 ---
+
+## 🚀 About Me
+
+- 🔭 I’m currently working on building scalable full-stack web applications and cloud architectures.
+- 🌱 I’m currently learning advanced distributed systems and modern cloud-native patterns.
+- 👯 I’m looking to collaborate on open-source projects and developer tools.
+- 💬 Ask me about **JavaScript, React, Node.js, Python, and Web Development**.
+- ⚡ Fun fact: I love solving complex algorithm challenges and exploring futuristic UI/UX designs.
+
+---
