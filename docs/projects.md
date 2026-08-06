@@ -13,3 +13,7 @@ Catalogue of featured applications and open source tools.
 ## 3. AI Code Review Bot
 - **Tech Stack**: Python, OpenAI API, GitHub Actions
 - **Description**: Automated pull request analyzer providing code optimization and security hints.
+
+## 4. Real-Time Analytics Dashboard
+- **Tech Stack**: React, WebSockets, Express.js, MongoDB, Chart.js
+- **Description**: Interactive monitoring interface for live system metrics and data streams.
