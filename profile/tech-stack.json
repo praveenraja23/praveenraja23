@@ -1,0 +1,29 @@
+{
+  "frontend": [
+    "React",
+    "Next.js",
+    "TypeScript",
+    "TailwindCSS",
+    "Vue.js"
+  ],
+  "backend": [
+    "Node.js",
+    "Express.js",
+    "Python",
+    "Django",
+    "FastAPI"
+  ],
+  "database": [
+    "PostgreSQL",
+    "MongoDB",
+    "Redis",
+    "MySQL"
+  ],
+  "devops": [
+    "Docker",
+    "Kubernetes",
+    "AWS",
+    "Git",
+    "GitHub Actions"
+  ]
+}
