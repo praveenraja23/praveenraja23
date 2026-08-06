@@ -1,0 +1,22 @@
+[
+  {
+    "name": "praveenraja23",
+    "type": "Profile README",
+    "language": "Markdown/JSON"
+  },
+  {
+    "name": "fullstack-commerce",
+    "type": "Web App",
+    "language": "TypeScript/Next.js"
+  },
+  {
+    "name": "devtools-cli",
+    "type": "CLI Tool",
+    "language": "Python"
+  },
+  {
+    "name": "ai-code-reviewer",
+    "type": "Automation Bot",
+    "language": "Python"
+  }
+]
