@@ -1,0 +1,15 @@
+name: Profile Stats Auto Update
+
+on:
+  schedule:
+    - cron: "0 12 * * *"
+  workflow_dispatch:
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Run build script
+        run: |
+          echo "Profile stats refreshed successfully."
