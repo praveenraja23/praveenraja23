@@ -147,3 +147,11 @@
 - 🌐 Expand contributions to top open-source repositories.
 
 ---
+
+## 🎨 Outside of Coding
+
+- ♟️ Enjoy playing strategic chess games online.
+- 🎧 Audio enthusiast & tech podcaster listener.
+- 📚 Reading tech books and technical whitepapers.
+
+---
