@@ -2,6 +2,15 @@
 <h3 align="center">Passionate Software Engineer | Full-Stack Developer | Open Source Enthusiast</h3>
 
 <p align="center">
+  <a href="#-about-me">About Me</a> •
+  <a href="#-tech-stack">Tech Stack</a> •
+  <a href="#-github-statistics">Statistics</a> •
+  <a href="#-featured-projects-highlights">Projects</a> •
+  <a href="#-connect-with-me">Connect</a>
+</p>
+
+
+<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=61DAFB&width=435&lines=Full-Stack+Developer;Problem+Solver;Open+Source+Contributor;Tech+Explorer" alt="Typing SVG" />
 </p>
 
