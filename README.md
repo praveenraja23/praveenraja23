@@ -117,3 +117,11 @@
 > *"Simplicity is prerequisite for reliability."* — Edsger W. Dijkstra
 
 ---
+
+## 📌 Quick Tips for Developers
+
+- 🔹 Keep functions small and focused on a single responsibility.
+- 🔹 Write clear commit messages following Conventional Commits format.
+- 🔹 Automate continuous testing and deployment workflows early.
+
+---
