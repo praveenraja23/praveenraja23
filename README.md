@@ -155,3 +155,11 @@
 - 📚 Reading tech books and technical whitepapers.
 
 ---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=praveenraja23&color=blueviolet&style=flat-square" alt="Visitor Count" />
+</p>
+
+<p align="center">
+  <i>Designed with ❤️ by Praveen Raja</i>
+</p>
