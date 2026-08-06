@@ -9,3 +9,7 @@ Catalogue of featured applications and open source tools.
 ## 2. DevTools CLI Utility
 - **Tech Stack**: Python, Rich, Click, Docker
 - **Description**: Command-line tool to automate local microservice orchestration and development setup.
+
+## 3. AI Code Review Bot
+- **Tech Stack**: Python, OpenAI API, GitHub Actions
+- **Description**: Automated pull request analyzer providing code optimization and security hints.
