@@ -98,3 +98,14 @@
 </p>
 
 ---
+
+## ⭐ Featured Projects Highlights
+
+| Project Name | Description | Tech Stack | Status |
+| :--- | :--- | :--- | :--- |
+| 🛒 **E-Commerce Platform** | Scalable online marketplace with payments | Next.js, Node.js, Postgres | 🟢 Active |
+| ⚡ **DevTools CLI** | Workflow automation utility for developers | Python, Click, Docker | 🟢 Active |
+| 🤖 **AI Code Reviewer** | Automated PR analysis & code feedback | Python, GitHub Actions | 🟡 Beta |
+| 📈 **Analytics Dashboard** | Real-time telemetry monitoring platform | React, WebSockets, MongoDB | 🟢 Active |
+
+---
